@@ -1,13 +1,17 @@
 {
-    "name": "todo-app-command-pattern",
-    "version": "1.0.0",
-    "description": "TODO application using Command pattern",
-    "main": "src/main.ts",
-    "scripts": {
-        "start": "ts-node src/main.ts"
-    },
-    "dependencies": {
-        "ts-node": "^10.9.1",
-        "typescript": "^5.8.3"
-    }
+  "name": "todo-app-command-pattern",
+  "version": "1.0.0",
+  "description": "TODO application using Command pattern",
+  "main": "src/main.ts",
+  "scripts": {
+    "start": "ts-node src/main.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.8.3"
+  }
 }
